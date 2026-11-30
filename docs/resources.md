@@ -28,6 +28,7 @@ The Core Libraries, [KMP FHIR SDK](https://github.com/orgs/ohs-foundation/reposi
 | [android-fhir](https://github.com/ohs-foundation/android-fhir) | Native Android FHIR libraries (Maintenance) |
 | [fhir-gateway](https://github.com/ohs-foundation/fhir-gateway) | Authentication proxy and granular FHIR access control |
 | [fhir-data-pipes](https://github.com/ohs-foundation/fhir-data-pipes) | SQL-on-FHIR extraction and analytical pipelines |
+| [kotlin-fhir-docs-checks-test](https://github.com/ohs-foundation/kotlin-fhir-docs-checks-test) | Test row for the docs checks, not a real repository |
 
 ### OHS Player reference toolkit
 
